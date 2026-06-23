@@ -1,0 +1,60 @@
+/* Mobile First Approach */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+
+.hero-section {
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 70vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white ;
+    text-align: center;
+    padding: 40px;
+}
+
+.card img {
+    height: 280px;
+    object-fit: cover;
+}
+
+footer {
+    font-size: 20px;
+}
+
+/* Tablet */
+
+@media (min-width: 1008px) {
+    .hero-section h1 {
+        font-size: 3rem;
+    }
+
+    .hero-section {
+        min-height: 80vh;
+    }
+}
+
+/* Desktop */
+
+@media (min-width: 992px) {
+    .hero-section h1 {
+        font-size: 4rem;
+    }
+
+    .hero-section p {
+        font-size: 1.3rem;
+    }
+}
